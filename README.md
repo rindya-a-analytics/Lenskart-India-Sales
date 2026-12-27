@@ -1,88 +1,65 @@
-# Lenskart India Sales Analytics
+# Lenskart India – Sales Analytics
 
 ## Project Overview
-An end-to-end Data Analytics project analysing Lenskart India's sales data to understand revenue trends, product performance, customer demographics and geographical sales distribution.
+An end-to-end Sales Analytics project focused on analysing Lenskart India's sales performance, product categories, customer demographics, geographical performance and sales channels.
 
-The project uses MySQL for data cleaning and SQL analysis, and Power BI for interactive dashboard development.
+The objective is to transform raw sales data into meaningful business insights using SQL and Power BI.
 
-## Business Objectives
-- Evaluate overall sales performance.
-- Identify monthly sales trends.
-- Analyse product category performance.
-- Compare sales across states and cities.
-- Evaluate online and offline sales channels.
-- Understand customer demographics.
-- Generate actionable business insights.
+## Tools & Technologies
+- MySQL Workbench – Data validation and SQL analysis
+- Microsoft Power BI – Interactive dashboards and data visualisation
+- DAX – Calculated columns and measures
 
-## Dataset Details
-- Records: 150,000
-- Date range: January 2022 – December 2025
-- Missing values: 0
-- Duplicate records: 0
-- Unique order IDs: 150,000
-
-## Tools and Technologies
-- MySQL Workbench
-- Microsoft Power BI
-- SQL
-- DAX
+## Dataset Overview
+- Total Records: 150,000
+- Dataset: Lenskart India Sales
+- Data validation: Checked missing values, duplicate records, data types and sales calculations.
 
 ## Project Workflow
+1. Imported and validated the sales dataset.
+2. Performed data quality checks using MySQL.
+3. Analysed sales trends, product categories, states, cities, channels and store types.
+4. Built interactive Power BI dashboards.
+5. Analysed customer demographics, including gender and age groups.
+6. Identified business insights from the analysis.
 
-### 1. Data Cleaning and Validation – MySQL
-- Imported the dataset into MySQL Workbench.
-- Checked and corrected data types.
-- Validated missing values and duplicate records.
-- Verified net sales calculations.
-- Confirmed zero calculation mismatches.
+## Dashboard Pages
 
-### 2. SQL Data Analysis
-Analysed:
-- Overall sales KPIs
-- Monthly sales trends
-- Product category performance
-- State-wise sales
-- City-wise sales
-- Sales channel performance
-- Store type performance
-
-### 3. Power BI Dashboard
-
-**Page 1 – Sales Performance**
+### 1. Sales Performance Dashboard
 - Total Orders
 - Total Units Sold
 - Total Net Sales
 - Average Order Value
 - Average Discount
-- Product Category Performance
-- Sales by Store Type
 - Monthly Sales Trend
+- Sales by Product Category
 - Sales by Channel
+- Sales by Store Type
 
-**Page 2 – Customer & Geographic Insights**
-- Sales by Customer Age Group
-- Top 10 Cities by Net Sales
-- Sales Distribution by Gender
-- Top 10 States by Net Sales
+### 2. Customer & Geographic Insights
+- Gender-wise Sales
+- Age Group Analysis
+- State-wise Sales Performance
+- City-wise Sales Performance
 - Key Business Insights
 
-Interactive date slicers allow users to explore the data across different periods.
+## Key Business Areas Explored
+- Monthly sales performance
+- Product category contribution
+- Online vs Offline sales
+- Store type performance
+- Customer demographic patterns
+- State and city-level sales distribution
 
-## Key Business Insights
-- Online and offline channels both contribute substantially to sales.
-- Sales are relatively balanced across product categories.
-- Multiple customer age groups contribute significantly to revenue.
-- Online Only is the highest-performing store type by net sales.
+## Repository Contents
+- `Lenskart_Sales_Analysis.sql` – SQL analysis queries
+- `Lenskart_Sales_Analytics.pbix` – Power BI dashboard
+- `Screenshots/` – Dashboard screenshots
 
-## Business Recommendations
-- Monitor online and offline channel performance.
-- Use category-level insights to support inventory planning.
-- Develop targeted marketing strategies using customer demographics.
-- Evaluate regional performance to identify growth opportunities.
+## Conclusion
+This project demonstrates the use of SQL and Power BI to analyse retail sales data, identify business patterns and present insights through interactive dashboards.
 
-## Project Outcome
-Developed an interactive two-page Power BI dashboard supported by SQL-based data validation and analysis, transforming raw sales data into meaningful business insights.
+---
 
-## Author
-Rindya
-Aspiring Data Analyst | MBA Graduate (2025)
+**Project Type:** Data Analytics Portfolio Project  
+**Author:** Rindya A
