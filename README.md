@@ -54,7 +54,14 @@ The objective is to transform raw sales data into meaningful business insights u
 ## Repository Contents
 - `Lenskart_Sales_Analysis.sql` – SQL analysis queries
 - `Lenskart_India_Sales.pbix` – Power BI dashboard
-- `Sales_Performance_Dashboard.png` `Customer_Insights_Dashboard.png` – Dashboard screenshots
+
+## Dashboard Preview
+
+### Sales Performance Dashboard
+![Sales Performance](Sales_Performance_Dashboard.png)
+
+### Customer & Geographic Insights
+![Customer Insights](Customer_Insights_Dashboard.png)
 
 ## Conclusion
 This project demonstrates the use of SQL and Power BI to analyse retail sales data, identify business patterns and present insights through interactive dashboards.
